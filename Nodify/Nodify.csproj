@@ -1,14 +1,14 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <Nullable>enable</Nullable>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
     <Authors>miroiu, bandysc, aether-devel</Authors>
     <Company>Aether</Company>
     <PackageId>AetherDevel.NodifyAvalonia</PackageId>
     <Product>AetherDevel.NodifyAvalonia</Product>
-    <Description>The core controls for a node based editor (designed for MVVM) for Avalonia 12 / .NET 10. Maintained fork of NodifyAvalonia.</Description>
+    <Description>The core controls for a node based editor (designed for MVVM) for Avalonia 12 / .NET 10 and .NET 11. Maintained fork of NodifyAvalonia.</Description>
     <Copyright>Miroiu Emanuel</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/aether-devel/nodify-avalonia</PackageProjectUrl>

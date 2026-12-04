@@ -4,6 +4,8 @@
 
 > - Breaking Changes:
 > - Features:
+>	- Added .NET 11 target (package now ships net10.0 and net11.0 assemblies)
+>	- Updated Avalonia to 12.2.1 and Xaml.Behaviors.Avalonia to 12.2.0
 > - Bugfixes:
 
 #### **Version 7.0.1**
